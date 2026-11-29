@@ -404,6 +404,10 @@ function quotum_sample_welcome_notice() {
     if ( ! $screen || ! in_array( $screen->id, array( 'toplevel_page_quotum', 'quotum_page_quotum-export-import' ), true ) ) {
         return;
     }
+    // Show the introduction on Manage Quotes only once per installation.
+    if ( 'toplevel_page_quotum' === $screen->id && ! add_option( 'quotum_samples_welcome_seen', '1', '', false ) ) {
+        return;
+    }
     echo '<div class="notice notice-info"><p><strong>' . esc_html__( 'Welcome to Quotum!', 'quotum' ) . '</strong> ' . esc_html__( 'Would you like to import three sample quotations by Victor Hugo, Dag Hammarskjöld and Franz Kafka?', 'quotum' ) . '</p>';
     echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="display:inline-block;margin:0 8px 12px 0;">';
     echo '<input type="hidden" name="action" value="quotum_import_samples">';
