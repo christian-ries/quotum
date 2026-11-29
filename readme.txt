@@ -182,6 +182,7 @@ Administrative actions require the appropriate WordPress capability and nonce ve
 = 0.7.8 =
 * Restrict the sample quotations welcome notice to Quotum administration pages.
 * Prevent the welcome notice from appearing on the WordPress Dashboard.
+* Show the welcome notice on Manage Quotes only once per installation.
 
 = 0.7.7 =
 * Improve optional vertical-line spacing and consistency on mobile and refreshable quotations.
