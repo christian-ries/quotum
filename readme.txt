@@ -4,7 +4,7 @@ Tags: quotations, quotes, shortcode, widget, csv
 Requires at least: 6.2
 Requires PHP: 8.0
 Tested up to: 7.1
-Stable tag: 0.7.7
+Stable tag: 0.7.8
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -178,6 +178,10 @@ The plugin does not collect analytics or tracking data.
 Administrative actions require the appropriate WordPress capability and nonce verification. User-supplied values are sanitized and database operations use WordPress database APIs.
 
 == Changelog ==
+
+= 0.7.8 =
+* Restrict the sample quotations welcome notice to Quotum administration pages.
+* Prevent the welcome notice from appearing on the WordPress Dashboard.
 
 = 0.7.7 =
 * Improve optional vertical-line spacing and consistency on mobile and refreshable quotations.
